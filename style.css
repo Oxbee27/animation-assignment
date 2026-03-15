@@ -1,0 +1,156 @@
+html,body{
+margin: 0;
+width: 100%;
+height: 100%;
+
+
+}
+
+nav{
+   
+display: flex;
+position: relative;
+width: 200px;
+z-index: 5;
+top: 30px;
+justify-content: space-evenly;
+align-items: center;
+left: 50px;
+
+}
+
+.side_text{
+position: fixed;
+justify-content: flex-start;
+/* align-items: flex-end; */
+top: 23%;
+font-family: monospace;
+font-size: 60px;
+text-transform: capitalize;
+text-align: left;
+z-index: 5;
+right: 88%;
+writing-mode: sideways-lr;
+
+
+}
+
+.logo{
+position: absolute;
+top: 5%;
+right: 20%;
+justify-content: center;
+align-items: center;
+width: 400px;
+}
+
+.image_text{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+position: absolute;
+top: 36%;
+left: 40%;
+text-transform: capitalize;
+color: white;
+
+}
+
+
+
+.first-bk{
+
+ position: absolute;
+background-color: white;
+width: 50%;
+height: 50%;
+z-index: 3;
+border-bottom-right-radius: 48%;
+bottom: 50%;
+
+}
+
+.second-bk{
+position: relative;
+background-color: white;
+width: 50%;
+height: 50%;
+z-index: 3;
+border-top-right-radius: 48%;
+bottom: 50%;
+
+}
+
+.top{
+background-color: orangered;
+height: 100%;
+animation-direction: normal;
+animation-timing-function: 0.3s;
+animation-duration: 1s;
+ animation: drive 4s ease-in-out;
+
+
+}
+
+.car{
+position: absolute;
+top: 38%;
+left: 10%;
+width: 20%;
+z-index: 10;
+animation-direction: normal;
+animation-timing-function: 6s;
+animation-duration: 1s;
+ animation: drive 4s ease-in-out;
+
+}
+
+.rider{
+position: absolute;
+left: 80%;
+height: 100%;
+bottom: 0%;
+animation-direction: normal;
+animation-timing-function: 0.3s;
+animation-duration: 1s;
+ animation: drive 4s ease-in-out;
+   
+}
+
+@keyframes drive{
+ from{ 
+    transform:translateX(12000%)
+
+ }
+
+to{
+
+transform: translateX(20%);
+
+
+}
+
+
+}
+
+@keyframes header{
+from{
+   transform:translateX(400px)
+
+}
+
+to{
+trnaform:translateX(10px)
+
+
+}
+
+}
+    
+
+
+
+
+
+
